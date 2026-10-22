@@ -1,12 +1,7 @@
 {
-  "recommendations": [
-    "bradlc.vscode-tailwindcss",
-    "dbaeumer.vscode-eslint",
-    "esbenp.prettier-vscode",
-    "ms-python.black-formatter",
-    "ms-python.debugpy",
-    "ms-python.python",
-    "rust-lang.rust-analyzer",
-    "vadimcn.vscode-lldb"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
