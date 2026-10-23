@@ -1360,6 +1360,8 @@ def wal_health_cmd(db_path, agent_id, json_output, no_checkpoint, no_quick_check
     from talos_agent.db import LocalDB, get_db_path
     from talos_agent.wal_health import collect_wal_health
 
+import utils.transport
+import utils.session
     ensure_app_dir()
 
     path = _Path(db_path).resolve() if db_path else get_db_path(agent_id)
